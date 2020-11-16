@@ -2,6 +2,7 @@
 - ### Plans 🎯 
   - [기능명세서]()
   - [제품백로그]()
+  - [기술스택](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
 ---------------------------------------
 
 - ### Rules 🤝 
