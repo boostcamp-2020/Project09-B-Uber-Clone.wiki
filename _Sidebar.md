@@ -17,5 +17,6 @@
   - [wrap-up 템플릿](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki/wrap-up-%ED%85%9C%ED%94%8C%EB%A6%BF)
 ---------------------------------------
 - ### 학습 정리 📚
-  - [web🕸]()
+  - [Backend]()
+  - [Frontend]()
 ---------------------------------------
