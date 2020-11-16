@@ -37,6 +37,7 @@
 
 ## Daily Scrum & Wrap-up 🏈
 > 🔥 scrum log 
+
 > 🌯 wrap-up log
 
 |   월   | 화     | 수     |   목   | 금     |
