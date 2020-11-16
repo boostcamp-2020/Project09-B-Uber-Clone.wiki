@@ -10,7 +10,6 @@
   - [브랜치 전략]()
 ---------------------------------------
 - ### Style Guides 👩‍🎨 
-  - [커밋 스타일 가이드]()
   - [이슈 템플릿](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki/%EC%9D%B4%EC%8A%88-%ED%85%9C%ED%94%8C%EB%A6%BF)
   - [풀리퀘스트 템플릿](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki/%ED%92%80%EB%A6%AC%ED%80%98%EC%8A%A4%ED%8A%B8-%ED%85%9C%ED%94%8C%EB%A6%BF)
   - [스프린트 회의 로그 템플릿](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98-%EB%A1%9C%EA%B7%B8-%ED%85%9C%ED%94%8C%EB%A6%BF)
