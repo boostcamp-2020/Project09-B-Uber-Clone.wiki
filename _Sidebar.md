@@ -4,7 +4,6 @@
   - [제품백로그](https://docs.google.com/spreadsheets/d/1y8hpgJG7sLcPhzAGuAuY3bhKOFKOvZw8XP4gzqymcEc/edit?usp=sharing)
   - [기술스택](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
 ---------------------------------------
-
 - ### Rules 🤝 
   - [그라운드 룰](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
   - [커밋/코딩 컨벤션](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0#4-%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98)
@@ -13,7 +12,7 @@
 - ### Log 📚
   - [scrum]()
   - [wrap-up]()
-  - [peersession]()
+  - [peer-session]()
   - [sprint]()
   - [retrospection]()
 
