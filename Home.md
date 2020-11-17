@@ -28,11 +28,11 @@
 
 | week   |      회의      |  회고 | 스크럼 마스터 |
 |----------|:-------------:|:------:|:------:|
-| 1주차 | 🏃🏻‍♂️ [sprint](#)  | ⌛️ [retrospection](#)  | 호영님 |
-| 2주차 | 🏃🏻‍♂️ [sprint](#)  | ⌛️ [retrospection](#)  | 진우님 |
-| 3주차 | 🏃🏻‍♂️ [sprint](#) | ⌛️ [retrospection](#)   | 소희님 |
-| 4주차 | 🏃🏻‍♂️ [sprint](#) | ⌛️ [retrospection](#)   | 수원님 |
-| 5주차 | 🏃🏻‍♂️ [sprint](#) | ⌛️ [retrospection](#)   | 호영님 |
+| 1주차 | 🏃🏻‍♂️ [sprint](#)  | ⌛️ [retrospection](#)  | 호영 |
+| 2주차 | 🏃🏻‍♂️ [sprint](#)  | ⌛️ [retrospection](#)  | 진우 |
+| 3주차 | 🏃🏻‍♂️ [sprint](#) | ⌛️ [retrospection](#)   | 소희 |
+| 4주차 | 🏃🏻‍♂️ [sprint](#) | ⌛️ [retrospection](#)   | 수원 |
+| 5주차 | 🏃🏻‍♂️ [sprint](#) | ⌛️ [retrospection](#)   | 호영 |
 
 
 ## Daily Scrum & Wrap-up 🏈
