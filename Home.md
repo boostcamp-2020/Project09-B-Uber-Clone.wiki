@@ -26,13 +26,13 @@
 
 ## Sprint Meeting Logs 🏃‍♂️
 
-| week   |      회의      |  회고 |
-|----------|:-------------:|:------:|
-| 1주차 | 🏃🏻‍♂️ [sprint](#)  | ⌛️ [retrospection](#)  | 
-| 2주차 | 🏃🏻‍♂️ [sprint](#)  | ⌛️ [retrospection](#)   |
-| 3주차 | 🏃🏻‍♂️ [sprint](#) | ⌛️ [retrospection](#)   |
-| 4주차 | 🏃🏻‍♂️ [sprint](#) | ⌛️ [retrospection](#)   |
-| 5주차 | 🏃🏻‍♂️ [sprint](#) | ⌛️ [retrospection](#)   |
+| week   |      회의      |  회고 | 스크럼 마스터 |
+|----------|:-------------:|:------:|:------:|
+| 1주차 | 🏃🏻‍♂️ [sprint](#)  | ⌛️ [retrospection](#)  | 호영님 |
+| 2주차 | 🏃🏻‍♂️ [sprint](#)  | ⌛️ [retrospection](#)  | 진우님 |
+| 3주차 | 🏃🏻‍♂️ [sprint](#) | ⌛️ [retrospection](#)   | 소희님 |
+| 4주차 | 🏃🏻‍♂️ [sprint](#) | ⌛️ [retrospection](#)   | 수원님 |
+| 5주차 | 🏃🏻‍♂️ [sprint](#) | ⌛️ [retrospection](#)   | 호영님 |
 
 
 ## Daily Scrum & Wrap-up 🏈
