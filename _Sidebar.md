@@ -1,7 +1,7 @@
 - ## [Home](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki)
 - ### Plans 🎯 
   - [기능명세서]()
-  - [제품백로그]()
+  - [제품백로그](https://docs.google.com/spreadsheets/d/1y8hpgJG7sLcPhzAGuAuY3bhKOFKOvZw8XP4gzqymcEc/edit?usp=sharing)
   - [기술스택](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
 ---------------------------------------
 
