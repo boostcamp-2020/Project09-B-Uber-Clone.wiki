@@ -3,6 +3,7 @@
   - [기능명세서](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki/%EA%B8%B0%EB%8A%A5%EB%AA%85%EC%84%B8%EC%84%9C)
   - [제품백로그](https://docs.google.com/spreadsheets/d/1y8hpgJG7sLcPhzAGuAuY3bhKOFKOvZw8XP4gzqymcEc/edit?usp=sharing)
   - [기술스택](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
+  - [기획서](https://docs.google.com/presentation/d/1RbICizAN9F1PNU39U-hk9RqQA41oMhTuzDKDGKDMOoc/edit#slide=id.gac2506d875_0_95)
 ---------------------------------------
 - ### Rules 🤝 
   - [그라운드 룰](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
