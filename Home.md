@@ -9,8 +9,8 @@
 
 ### Plans 🎯 
   - [기능명세서]()
-  - [제품백로그]()
-  - [기술스택](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
+  - [제품백로그](https://docs.google.com/spreadsheets/d/1y8hpgJG7sLcPhzAGuAuY3bhKOFKOvZw8XP4gzqymcEc/edit#gid=0)
+  - [기술스택](https://docs.google.com/spreadsheets/d/1y8hpgJG7sLcPhzAGuAuY3bhKOFKOvZw8XP4gzqymcEc/edit#gid=2058408419)
   - [기획서](https://docs.google.com/presentation/d/1RbICizAN9F1PNU39U-hk9RqQA41oMhTuzDKDGKDMOoc/edit#slide=id.gac2506d875_0_95)
 
 ### Rules 🤝 
