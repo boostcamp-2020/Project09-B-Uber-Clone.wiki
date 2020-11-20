@@ -44,7 +44,7 @@
 |   월   | 화     | 수     |   목   | 금     |
 |:------:|:-----:|:-----:|:------:|:-----:|
 |   11/16   | 17    |  18   |   19   |  20   |
-| - | [🌯](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki/Wrap-up#2020-11-17)| [🌯](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki/Wrap-up#2020-11-18) | [🌯](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki/Wrap-up#2020-11-19) |[🔥](#) [🌯](#) |
+| - | [🌯](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki/Wrap-up#2020-11-17)| [🌯](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki/Wrap-up#2020-11-18) | [🌯](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki/Wrap-up#2020-11-19) | [🌯](#) |
 |   23   |  24   |  25   |   26   |  27   |
  | [🔥](#) [🌯](#) |[🔥](#) [🌯](#) | [🔥](#) [🌯](#) |[🔥](#) [🌯](#) |[🔥](#) [🌯](#) |
 
