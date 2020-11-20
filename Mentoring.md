@@ -1,17 +1,17 @@
-## 2020-11-18
-### 📣 사전 공지
+# 2020-11-18
+## 📣 사전 공지
 #### 핵심 기능 위주로 Feature 설계
  - 회원가입 / 로그인 (드라이버, 사용자 각각)
  - 사용자 액션 Flow 정의
  - 드라이버 액션 Flow 정의
 #### 간단한 자기소개 준비 
 
-### 🔖 제출 내용 
+## 🔖 제출 내용 
 - [기능 명세서](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki/%EA%B8%B0%EB%8A%A5%EB%AA%85%EC%84%B8%EC%84%9C)
 - [와이어프레임](https://ovenapp.io/view/SyndUx5fW2dyfsv6MkODdkYLo0eIwyJZ/9Fy1c)
 - [백로그](https://docs.google.com/spreadsheets/d/1y8hpgJG7sLcPhzAGuAuY3bhKOFKOvZw8XP4gzqymcEc/edit?usp=sharing)
 
-### 💡 멘토링 내용
+## 💡 멘토링 내용
 #### ❓ UI를 얼마나 (구체적으로, 어느 시점에?, 시간을 얼마나 쏟아야 할 지) 잡고가야 할까요?
 - UI라이브러리를 적극 활용 
 - 기능 위주로 구현하도록
