@@ -5,7 +5,7 @@
 - **J110 안소희** [@ahnsoheee](https://github.com/ahnsoheee)
 - **J163 이진우** [@GrasshopperBears](https://github.com/GrasshopperBears)
 - **J167 이호영** [@2hoyeong](https://github.com/2hoyeong)
-- **J168 정수원** [@JungSwon](https://github.com/JungSwon) 
+- **J186 정수원** [@JungSwon](https://github.com/JungSwon) 
 
 ### Plans 🎯 
   - [기능명세서](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki/%EA%B8%B0%EB%8A%A5%EB%AA%85%EC%84%B8%EC%84%9C)
