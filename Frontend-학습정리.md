@@ -35,8 +35,9 @@
 </details>
 
 <details> 
-<summary>2. Redux 개념</summary>
+<summary>2. Redux </summary>
 
+## Redux 개념
 - facebook 에서 만든 JavaScript 상태 관리 라이브러리
 - 컴포넌트의 상태 관련 로직을 분리하여 효율적으로 관리할 수 있다.
 - 스토어를 통해 컴포넌트에 원하는 상태값과 함수를 직접 주입할 수 있다.
