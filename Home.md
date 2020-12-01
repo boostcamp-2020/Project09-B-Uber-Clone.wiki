@@ -52,7 +52,7 @@
 ## 피어세션 📋
 |index|    date   |  log |
 |:---:|:---------:|:----:|
-|1차| 2020/11/27 |[📃](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki/Wrap-up#2020-11-30)|
+|1차| 2020/11/27 |[📃](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki/Wrap-up#2020-11-30)|[🔥](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki/Scrum#2020-12-01) |
 
 ## 멘토링 💡
 |index|    date   |  log |
