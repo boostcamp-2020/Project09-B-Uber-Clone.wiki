@@ -60,3 +60,4 @@
 |:---:|:---------:|:----:|
 |  1차| 2020/11/18 | [📌](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki/Mentoring#2020-11-18) |
 |  2차| 2020/11/25 | [📌](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki/Mentoring#2020-11-25) |
+|  3차| 2020/12/02 | [📌](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki/Mentoring#2020-12-02) |
