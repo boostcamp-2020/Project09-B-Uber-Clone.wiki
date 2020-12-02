@@ -58,6 +58,6 @@
 ## 멘토링 💡
 |index|    date   |  log |
 |:---:|:---------:|:----:|
-|  1차| 2020/11/18 | [📌](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki/Mentoring#2020-11-18) |
-|  2차| 2020/11/25 | [📌](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki/Mentoring#2020-11-25) |
-|  3차| 2020/12/02 | [📌](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki/Mentoring#2020-12-02) |
+|  1차| 2020/11/18 | [📌](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki/Mentoring#2020-11-18-멘토링-내용) |
+|  2차| 2020/11/25 | [📌](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki/Mentoring#2020-11-25-멘토링-내용-1) |
+|  3차| 2020/12/02 | [📌](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki/Mentoring#2020-12-02-멘토링-내용-2) |
