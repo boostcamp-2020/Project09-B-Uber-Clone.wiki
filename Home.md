@@ -1,5 +1,7 @@
 ## 지도 컴포넌트를 활용한 Uber 서비스 클론 구현 🚖
 
+### [택시자버 배포 주소](http://101.101.218.57)
+
 ### Member 👨‍👩‍👦‍👦
 
 - **J110 안소희** [@ahnsoheee](https://github.com/ahnsoheee)
