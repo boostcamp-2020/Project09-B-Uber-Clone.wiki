@@ -114,3 +114,8 @@
     - 리덕스의 내장 함수 subscribe, unsubscribe 함수를 사용할 수 있다.
 
 </details>
+
+<details> 
+<summary>3. Redux + a </summary>
+
+[Notion](https://www.notion.so/Redux-bd2547d8316c4e27888bbe01da693b71)
