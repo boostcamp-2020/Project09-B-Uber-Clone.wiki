@@ -119,3 +119,4 @@
 <summary>2.1 Redux + a </summary>
 
 [Notion](https://www.notion.so/Redux-bd2547d8316c4e27888bbe01da693b71)
+</details>
