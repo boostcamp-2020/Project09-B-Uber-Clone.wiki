@@ -56,6 +56,7 @@
 |index|    date   |  log |
 |:---:|:---------:|:----:|
 |1차| 2020/11/27 |[📃](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki/Wrap-up#2020-11-30)|
+|2차| 2020/12/04 |[📃](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki/%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98#2020-12-04)|
 
 ## 멘토링 💡
 |index|    date   |  log |
