@@ -34,7 +34,7 @@
 |:----:|:------:|:--------------:|:------------:|
 | 1주차 | [🏃🏻‍♂️](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98#%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98-%EB%A1%9C%EA%B7%B8-1%EC%A3%BC%EC%B0%A8-%EF%B8%8F) | [⌛️](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0#2020-11-20)  | 호영 |
 | 2주차 | [🏃🏻‍♂️](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98#%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98-%EB%A1%9C%EA%B7%B8-2%EC%A3%BC%EC%B0%A8-%EF%B8%8F%EF%B8%8F) | [⌛️](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0#2020-11-27-%EC%9D%B4%EB%B2%88%EC%A3%BC-%ED%9A%8C%EA%B3%A0)  | 진우 |
-| 3주차 | [🏃🏻‍♂️](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98#%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98-%EB%A1%9C%EA%B7%B8-3%EC%A3%BC%EC%B0%A8-%EF%B8%8F%EF%B8%8F%EF%B8%8F) | [⌛️](#)  | 소희 |
+| 3주차 | [🏃🏻‍♂️](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98#%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98-%EB%A1%9C%EA%B7%B8-3%EC%A3%BC%EC%B0%A8-%EF%B8%8F%EF%B8%8F%EF%B8%8F) | [⌛️](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0#2020-12-04-%EC%9D%B4%EB%B2%88%EC%A3%BC-%ED%9A%8C%EA%B3%A0)  | 소희 |
 | 4주차 | [🏃🏻‍♂️](#) | [⌛️](#)  | 수원 |
 | 5주차 | [🏃🏻‍♂️](#) | [⌛️](#)  | 호영 |
 
