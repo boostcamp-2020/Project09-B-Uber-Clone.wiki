@@ -348,8 +348,7 @@
 - 서버 배포
 - 리드미 작성
 - 디렉토리명 수정
-- 기술 선정 이유 ?
-(https://docs.google.com/spreadsheets/d/1y8hpgJG7sLcPhzAGuAuY3bhKOFKOvZw8XP4gzqymcEc/edit#gid=2058408419)
+- 기술 선정 이유 작성 -> 주말 숙제
 - 데모
 - 피어세션
 - 마스터클래스
