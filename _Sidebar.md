@@ -3,7 +3,7 @@
   - [기능명세서](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki/%EA%B8%B0%EB%8A%A5%EB%AA%85%EC%84%B8%EC%84%9C)
   - [제품백로그](https://docs.google.com/spreadsheets/d/1y8hpgJG7sLcPhzAGuAuY3bhKOFKOvZw8XP4gzqymcEc/edit?usp=sharing)
   - [기술스택](https://docs.google.com/spreadsheets/d/1y8hpgJG7sLcPhzAGuAuY3bhKOFKOvZw8XP4gzqymcEc/edit#gid=2058408419)
-     - [선정 이유](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki/%EC%84%A0%EC%A0%95-%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D%EC%9D%98-%EC%9E%A5%EC%A0%90-%EB%B0%8F-%EC%84%A0%EC%A0%95-%EC%9D%B4%EC%9C%A0)
+     - [장점 및 선정 이유](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki/%EC%84%A0%EC%A0%95-%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D%EC%9D%98-%EC%9E%A5%EC%A0%90-%EB%B0%8F-%EC%84%A0%EC%A0%95-%EC%9D%B4%EC%9C%A0)
   - [기획서](https://docs.google.com/presentation/d/1RbICizAN9F1PNU39U-hk9RqQA41oMhTuzDKDGKDMOoc/edit#slide=id.gac2506d875_0_95)
   - [React 라우팅](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki/React-%EB%9D%BC%EC%9A%B0%ED%8C%85)
   - [유저-드라이버 action flow](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki/%EC%9C%A0%EC%A0%80-%EB%93%9C%EB%9D%BC%EC%9D%B4%EB%B2%84-action-flow)
