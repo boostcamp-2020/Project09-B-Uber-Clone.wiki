@@ -9,6 +9,7 @@
 - 사용자 로그인 페이지: /signin
 - 사용자 메인페이지: /map
 - 사용자 매칭 중 페이지: /matching
+- 사용자 이용 내역 조회 페이지: /history
 
 
 ### /driver
