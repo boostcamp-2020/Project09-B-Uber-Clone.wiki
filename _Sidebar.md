@@ -23,5 +23,5 @@
 - ### 학습정리📚
   - [Backend](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki/Backend-%ED%95%99%EC%8A%B5%EC%A0%95%EB%A6%AC)
   - [Frontend](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki/Frontend-%ED%95%99%EC%8A%B5%EC%A0%95%EB%A6%AC)
-  - [Common](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki/Common)
+  - [Common](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki/Common-%ED%95%99%EC%8A%B5%EC%A0%95%EB%A6%AC)
 ---------------------------------------
