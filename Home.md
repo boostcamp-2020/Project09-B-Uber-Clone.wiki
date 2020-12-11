@@ -53,51 +53,6 @@
 | [🌯](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki/Wrap-up#2020-11-23) |[🔥](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki/Scrum#2020-12-01)[🌯](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki/Wrap-up#2020-12-01)|[🔥](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki/Scrum#2020-12-02)[🌯](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki/Wrap-up#2020-12-02)|[🔥](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki/Scrum#2020-12-03)[🌯](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki/Wrap-up#2020-12-03)|[🔥](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki/Scrum#2020-12-04)|
 |   7   |   8   |   9   |   10   |   11  |
 | [🌯](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki/Wrap-up#2020-12-07) | [🔥](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki/Scrum#2020-12-08)[🌯](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki/Wrap-up#2020-12-08)|[🔥](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki/Scrum#2020-12-09)[🌯](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki/Wrap-up#2020-12-10)|[🔥](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki/Scrum#2020-12-10)[🌯](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki/Wrap-up#2020-12-10)|[🔥](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki/Scrum#2020-12-10-1)
-
-### 1. 어제 한 일 🌙
-
-#### 공통 
-
-
-#### 안소희
-- 메뉴 컴포넌트 수정
-- 로그아웃 기능 보완
-- 탑승 후 이용 내역 저장하기 
-
-#### 이진우
-- svg 버그 fix
-- 드라이버 자동 생성 페이지 작업
-
-#### 이호영
-- 전화 버튼 구현
-- 드라이버 현재 위치에서 출발지까지 경로 표시
-- 드라이버 출발지에서 도착지까지 경로 표시
-
-#### 정수원
-- history 저장
-- history 전송
-- UI fix 
-    - 전체적으로 컴포넌트 margin/width 조정
-
-### 2. 오늘 할 일 🔥  
-
-## 공통
-- userHistory에 endTime 뺄지 말지
-
-#### 안소희
-- 탑승 후 사용자 이용 내역 저장하기
-
-#### 이진우
-- 드라이버 테스트 페이지 드라이버 자동 이동 기능
-
-#### 이호영
-- 버그 수정
-    
-#### 정수원 
-- ui fix
-- history 관련 PR review 반영 
-)|
-
  
 ## 피어세션 📋
 |index|    date   |  log |
