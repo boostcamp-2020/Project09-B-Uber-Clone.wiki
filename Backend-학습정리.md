@@ -106,5 +106,20 @@ class AuthDirective extends SchemaDirectiveVisitor {
 }
 export default AuthDirective;
 ```
-
 </details>
+
+<details>
+<summary>3. mongoDB </summary>
+<a href='https://www.notion.so/mongoDB-629d08e938b8463d9a5075f8c660af98'>notion-mongoDB</a>
+</details>
+
+<details>
+<summary>4. NoSQL </summary>
+<a href='https://www.notion.so/NoSQL-7fbe0220b7f14becbdc7fd0fa3dc9d2b'>notion-NoSQL</a>
+</details>
+
+<details>
+<summary>5. GraphQL </summary>
+<a href='https://www.notion.so/GraphQL-d07b029d42f24fa58561620b0e0681e6'>notion-GraphQL</a>
+</details>
+
