@@ -53,6 +53,8 @@
 | [🌯](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki/Wrap-up#2020-11-23) |[🔥](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki/Scrum#2020-12-01)[🌯](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki/Wrap-up#2020-12-01)|[🔥](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki/Scrum#2020-12-02)[🌯](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki/Wrap-up#2020-12-02)|[🔥](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki/Scrum#2020-12-03)[🌯](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki/Wrap-up#2020-12-03)|[🔥](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki/Scrum#2020-12-04)|
 |   7   |   8   |   9   |   10   |   11  |
 | [🌯](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki/Wrap-up#2020-12-07) | [🔥](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki/Scrum#2020-12-08)[🌯](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki/Wrap-up#2020-12-08)|[🔥](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki/Scrum#2020-12-09)[🌯](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki/Wrap-up#2020-12-10)|[🔥](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki/Scrum#2020-12-10)[🌯](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki/Wrap-up#2020-12-10)|[🔥](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki/Scrum#2020-12-10-1)
+|   14   |   15   |   16   |   17   |   18  |
+| [🌯](https://github.com/boostcamp-2020/Project09-B-Uber-Clone/wiki/Wrap-up#2020-12-14) | [🔥](#)[🌯](#)|[🔥](#)[🌯](#)|[🔥](#)[🌯](#)|[🔥](#)
  
 ## 피어세션 📋
 |index|    date   |  log |
